@@ -91,7 +91,7 @@ AMA Computer College - Cotabato Campus
 
 Feel free to reach out if you want to collaborate on projects, discuss technology, or just chat about software development!
 
-- 🌐 Portfolio: [fad-junaid.site](https://fad-junaid.site/)
+- 🌐 Portfolio: [fad-junaid.com](https://fad-junaid.com/)
 - 📧 Email: fahadjunaid60@gmail.com
 - 📱 Phone: +639568159668
 
